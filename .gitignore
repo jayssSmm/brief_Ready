@@ -2,3 +2,7 @@
 .env
 node_modules
 __pycache__/
+!.env.example
+*.pyc
+dist/
+backend/eval_results.json
