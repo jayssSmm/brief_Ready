@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {"terms": ["modern","sleek","clean","fresh","stylish","cool","attractive","professional-looking"],
+     "topic": "design_style", "label": "Style not defined", "reason": "Subjective style word", "hint": "Share 2 or 3 example sites you like"},
+    {"terms": ["simple","basic","easy","minimal"],
+     "topic": "core_features", "label": "Scope unclear", "reason": "Could mean few features or easy to use", "hint": "List the features that must exist"},
+    {"terms": ["quick","quickly","fast","asap","urgent","urgently","soon","immediately"],
+     "topic": "deadline", "label": "Deadline not defined", "reason": "No date given", "hint": "Give a calendar date"},
+    {"terms": ["tomorrow","next week","next friday","end of month","this month"],
+     "topic": "deadline", "label": "Deadline is not a calendar date", "reason": "Relative date, needs a calendar date", "hint": "Give a calendar date"},
+    {"terms": ["user-friendly","intuitive","seamless","smooth"],
+     "topic": "definition_of_done", "label": "Ease of use not defined", "reason": "Not measurable", "hint": "What should a user be able to do easily"},
+    {"terms": ["scalable","robust","secure","powerful","high-performance"],
+     "topic": "definition_of_done", "label": "Quality level not defined", "reason": "Not measurable", "hint": "What load or security level"},
+    {"terms": ["cheap","affordable","low-cost","budget-friendly"],
+     "topic": "budget", "label": "Budget not defined", "reason": "No amount given", "hint": "Give a budget range"},
+    {"terms": ["some","few","many","several","lots","couple"],
+     "topic": "scope_pages_screens", "label": "Quantity not defined", "reason": "Quantity not stated", "hint": "Give a number"},
+    {"terms": ["etc","and so on","and more"],
+     "topic": "core_features", "label": "Open-ended list", "reason": "Open-ended list", "hint": "List everything required"},
+    {"terms": ["similar to","inspired by"],
+     "patterns": ["like\\s+(?:an?\\s+|the\\s+)?(?-i:[A-Z])[\\w'-]*"],
+     "topic": "core_features", "label": "Reference without scope", "reason": "Reference without scope", "hint": "Which parts should match"},
+    {"terms": ["ai-powered","smart"],
+     "topic": "core_features", "label": "AI behaviour not defined", "reason": "Unclear what it does", "hint": "What should it decide or generate"},
+    {"terms": ["good","great","better","best","nice"],
+     "topic": "definition_of_done", "label": "Quality not defined", "reason": "Quality not defined", "hint": "How will it be judged"},
+    {"terms": ["something","stuff","a thing"],
+     "topic": "deliverable_type", "label": "Deliverable not named", "reason": "Deliverable not named", "hint": "What exactly is delivered"}
+  ]
+}

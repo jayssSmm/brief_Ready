@@ -1,0 +1,8 @@
+{
+  "website": ["deliverable_type","scope_pages_screens","core_features","content_source","design_style","audience","deadline","budget","revisions_feedback","definition_of_done","hosting_domain","responsibilities"],
+  "web_app": ["deliverable_type","scope_pages_screens","core_features","platform_tech","integrations_accounts","audience","deadline","budget","revisions_feedback","definition_of_done","hosting_domain","responsibilities"],
+  "mobile_app": ["deliverable_type","platform_tech","scope_pages_screens","core_features","integrations_accounts","audience","deadline","budget","definition_of_done","responsibilities"],
+  "design": ["deliverable_type","design_style","content_source","audience","deadline","budget","revisions_feedback","definition_of_done","responsibilities"],
+  "content": ["deliverable_type","scope_pages_screens","design_style","audience","content_source","deadline","budget","revisions_feedback","definition_of_done"],
+  "other": ["deliverable_type","scope_pages_screens","core_features","deadline","budget","definition_of_done","responsibilities"]
+}
