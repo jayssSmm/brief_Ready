@@ -69,6 +69,7 @@ def verify_quote(request: str, quote: str) -> tuple[int, int] | None:
     pos = n_req.find(n_q)
     if pos == -1:
         return None
+    
     start = idx[pos]
     end = idx[pos + len(n_q) - 1] + 1
     return u16(request, start), u16(request, end)
