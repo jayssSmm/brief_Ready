@@ -1,6 +1,6 @@
 import re
 import pytest
-from backend.verify.text_normalisation import verify_quote, normalise_request_text, u16, find_all_spans
+from app.verify import verify_quote, normalise_request_text, u16, find_all_spans
 
 
 def js_slice(text, s, e):
