@@ -1,0 +1,28 @@
+# Run everything:  docker compose up --build
+#   Frontend  http://localhost:8080
+#   API       http://localhost:8000   (docs at /docs)
+# Needs backend/.env with GROQ_API_KEY (copy backend/.env.example).
+
+services:
+  backend:
+    build: ./backend
+    env_file: ./backend/.env
+    environment:
+      # Overrides .env so CORS matches the frontend container's address.
+      FRONTEND_ORIGIN: http://localhost:8080
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        # Address the browser uses to reach the API (not the Docker-internal name).
+        VITE_API_URL: ${VITE_API_URL:-http://localhost:8000}
+    ports:
+      - "8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
