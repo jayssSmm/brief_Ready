@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+groq
+slowapi
+python-dotenv
+pytest
+httpx
+dotenv
