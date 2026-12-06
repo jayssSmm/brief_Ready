@@ -1,6 +1,8 @@
-// The only file that talks to the backend. With no VITE_API_URL it serves the stub below.
+// The only file that talks to the backend.
+// VITE_API_URL empty or unset = same origin (single deployment). Set it for local dev.
+// VITE_USE_STUB=true serves the demo response below without any backend.
 const BASE = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
-export const usingStub = !BASE;
+export const usingStub = import.meta.env.VITE_USE_STUB === 'true';
 
 const MESSAGES = {
   INPUT_TOO_SHORT: 'Paste at least 15 characters of the client’s message.',

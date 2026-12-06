@@ -98,3 +98,9 @@ async def review(request: Request, body: ReviewRequest):
     except Exception as e:  # caught here so the 500 still gets CORS headers
         log.error("internal error: %s", type(e).__name__)  # type only, never request text
         return error_response(500, "INTERNAL", "Something went wrong. Please try again.")
+
+
+# Must stay last: serves the built frontend if backend/static exists (single deployment).
+from .static import mount_frontend  # noqa: E402
+
+mount_frontend(app)

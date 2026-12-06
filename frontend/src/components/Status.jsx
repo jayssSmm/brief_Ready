@@ -13,7 +13,7 @@ export function StatusBanner({ phase, stub }) {
     return <p className="banner info" role="status">Waking the server (free tier). The first request can take up to a minute.</p>;
   }
   if (stub) {
-    return <p className="banner info" role="status">Showing demo data. Set VITE_API_URL to review your own text.</p>;
+    return <p className="banner info" role="status">Showing demo data. Turn off VITE_USE_STUB to review your own text.</p>;
   }
   return null;
 }
