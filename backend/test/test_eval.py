@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 from app.models import TOPICS
-from backend.eval import aggregate, percentile, quote_match, ratio, score_request
+from scripts.eval import aggregate, percentile, quote_match, ratio, score_request
 
 LABELS = Path(__file__).resolve().parent.parent / "data" / "eval" / "requests.jsonl"
 
