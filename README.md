@@ -4,7 +4,7 @@ Turns a vague client message into a verified project brief for freelancers.
 
 Team Innofusion. Backend: Samman Jaiswal. Frontend: Jatin Sharma.
 
-**Live app:** TBD &nbsp;|&nbsp; [Architecture](docs/ARCHITECTURE.md) &nbsp;|&nbsp; [Disclosures](docs/DISCLOSURES.md)
+**Live app:** [brief-ready-rjyv.onrender.com](https://brief-ready-rjyv.onrender.com/) &nbsp;|&nbsp; [Architecture](docs/ARCHITECTURE.md) &nbsp;|&nbsp; [Disclosures](docs/DISCLOSURES.md)
 
 ## The problem
 Clients send requests like "Build a modern website quickly". A freelancer has to work out what is actually
